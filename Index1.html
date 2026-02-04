@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>مدرسة الجودة</title>
+
+<style>
+body{
+    font-family:"Segoe UI", Tahoma, Arial, sans-serif;
+    margin:0;
+    background:url('Zizo.png') fixed;
+    background-size:cover;
+    color:#2c3e50;
+}
+
+header{
+    background:rgba(255,255,255,.8);
+    padding:20px;
+    text-align:center;
+}
+
+header img{
+    width:120px;
+    mix-blend-mode:multiply;
+}
+
+header h1{
+    color:#1E3A8A;
+    font-weight:bold;
+}
+
+nav{
+    background:#1E3A8A;
+    padding:12px;
+    text-align:center;
+}
+
+nav a{
+    color:#F3F4F6;
+    margin:0 20px;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+nav a:hover{
+    color:#3B82F6;
+}
+
+section{
+    display:none;
+    background:rgba(255,255,255,.9);
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+    font-weight:bold;
+    color:#2c3e50;
+}
+
+section.active{
+    display:block;
+}
+
+footer{
+    background:#1E3A8A;
+    color:#F3F4F6;
+    text-align:center;
+    padding:10px;
+    margin-top:20px;
+    font-weight:bold;
+    font-size:18px;
+}
+
+label{
+    font-weight:bold;
+    font-size:18px;
+    display:block;
+    margin-top:10px;
+    color:#2c3e50;
+}
+
+input,select{
+    width:95%;
+    padding:10px;
+    margin-top:5px;
+    border-radius:5px;
+    border:1px solid #777;
+    font-size:16px;
+    color:#2c3e50;
+}
+
+button{
+    background:#1E3A8A;
+    color:#F3F4F6;
+    padding:12px 25px;
+    border:0;
+    font-size:18px;
+    border-radius:5px;
+    margin-top:15px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#3B82F6;
+    color:#fff;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+    font-size:18px;
+    color:#2c3e50;
+}
+
+th{
+    background:#1E3A8A;
+    color:#F3F4F6;
+    padding:10px;
+}
+
+td{
+    background:#E0E7FF;
+    padding:10px;
+    border:1px solid #1E3A8A;
+}
+
+#about{
+    background:rgba(255,255,255,.95);
+    border:2px solid #1E3A8A;
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+    line-height:1.8;
+}
+
+#about h2{
+    color:#1E3A8A;
+    font-size:26px;
+}
+
+#about h3{
+    color:#3B82F6;
+    margin-top:15px;
+}
+
+#about p{
+    font-size:18px;
+    color:#2c3e50;
+}
+</style>
+
+<script>
+function showSection(id){
+    document.querySelectorAll("section").forEach(s=>s.classList.remove("active"));
+    document.getElementById(id).classList.add("active");
+}
+
+function showMessage(form){
+    alert("تم إرسال نموذج التسجيل بنجاح");
+    form.reset();
+}
+</script>
+</head>
+
+<body>
+
+<header>
+<img src="Ziryab.png" alt="">
+<h1>مدرسة الجودة</h1>
+</header>
+
+<nav>
+<a onclick="showSection('home')">الرئيسية</a>
+<a onclick="showSection('about')">عن المدرسة</a>
+<a onclick="showSection('classes')">الصفوف</a>
+<a onclick="showSection('register')">التسجيل</a>
+</nav>
+
+<section id="home" class="active">
+
+    <h2 style="color:#1E3A8A; font-size:28px; margin-bottom:10px;">
+        مرحباً بكم في مدرسة الجودة
+    </h2>
+
+    <p style="font-size:20px; line-height:1.8; color:#2c3e50; margin-bottom:20px;">
+        نسعد بزيارتكم لمدرسة الجودة، حيث نحرص على تقديم تعليم متميز 
+        يعتمد على الإبداع، الجودة، وتنمية مهارات الطلاب لبناء جيل قادر 
+        على مواكبة تطورات المستقبل بثقة وتميّز.
+    </p>
+
+    <p style="color:#3B82F6; font-size:22px; margin-top:20px;">
+        مدرسة الجودة بيئة تعليمية رائدة تُلهم الإبداع وتبني جيلاً متميزاً للمستقبل.
+    </p>
+
+    <h3 style="color:#3B82F6; margin-top:25px;">صورة المدرسة</h3>
+    <img src="Zizo.png" width="320" style="border-radius:10px; margin-bottom:20px;">
+
+    <h3 style="color:#3B82F6; margin-top:25px;">نبذة صوتية عن المدرسة</h3>
+    <audio controls style="width:100%; margin-bottom:20px;">
+        <source src="مدرسة الجودة.mp3" type="audio/mpeg">
+    </audio>
+
+    <h3 style="color:#3B82F6; margin-top:25px;">فيديو تعريفي</h3>
+    <video width="100%" controls style="border-radius:10px;">
+        <source src="فيديو تعليمي.mp4" type="video/mp4">
+    </video>
+
+</section>
+
+<section id="about">
+<h2>عن مدرسة الجودة</h2>
+<p>مدرسة الجودة تهدف إلى بناء جيل مبدع يمتلك مهارات المستقبل، وتوفر بيئة تعليمية حديثة تعتمد على التكنولوجيا والتفاعل.</p>
+<h3>رؤيتنا</h3>
+<p>تحقيق تعليم عالي الجودة يواكب التطور العالمي.</p>
+<h3>رسالتنا</h3>
+<p>تقديم تعليم شامل يركز على الإبداع والابتكار.</p>
+</section>
+
+<section id="classes">
+<h2>الصفوف المتاحة</h2>
+<table>
+<tr><th>الصفوف</th></tr>
+<tr><td>● الصف الأول</td></tr>
+<tr><td>● الصف الثاني</td></tr>
+<tr><td>● الصف الثالث</td></tr>
+</table>
+
+<h2>المواد الدراسية</h2>
+<table>
+<tr><th>المواد</th></tr>
+<tr><td>1- الرياضيات</td></tr>
+<tr><td>2- العلوم</td></tr>
+<tr><td>3- اللغة العربية</td></tr>
+</table>
+</section>
+
+<section id="register">
+<h2>نموذج تسجيل طالب جديد</h2>
+<form onsubmit="showMessage(this);return false;">
+<label>الاسم الكامل</label><input type="text" required>
+<label>العمر</label><input type="number" required>
+<label>الصف</label>
+<select required>
+<option>الصف الأول</option>
+<option>الصف الثاني</option>
+<option>الصف الثالث</option>
+</select>
+<label>رقم ولي الأمر</label><input type="text" required>
+<label>البريد الإلكتروني</label><input type="email" required>
+<button type="submit">إرسال</button>
+</form>
+</section>
+
+<footer><b>جميع الحقوق محفوظة © مدرسة الجودة 2026</b></footer>
+
+</body>
+</html>
